@@ -3,6 +3,7 @@
 * video
 * implement boss health bar
 * new music
+* enemy difficulty setting
 * improve look and feel (add changes to changelog)
 * volume setting
 * high score
